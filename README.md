@@ -81,3 +81,8 @@ into `zc_plugins/` and install from Admin > Modules > Plugin Manager.
 Uninstalling from Plugin Manager removes the admin page registration and
 the settings. No product or order data is touched — the module creates no
 tables of its own.
+
+
+## v1.0.2 (2026-12-30)
+
+- Direct-access guards: opening a plugin PHP file by its web address now shows "Illegal Access" instead of a server error.

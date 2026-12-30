@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * zenX Inventory Insights — admin.
  * Read-only inventory report: overview, products, low/out, value,
@@ -246,7 +247,7 @@ body.zenx-dark .zii-swatch{background:#fff}body.zenx-dark .zii-swatch-low{backgr
 <body>
 <?php require DIR_WS_INCLUDES . 'header.php'; ?>
 <div class="container-fluid zii-admin">
-<h1>zenX Inventory Insights<span class="zii-version">v1.0.1</span></h1>
+<h1>zenX Inventory Insights<span class="zii-version">v1.0.2</span></h1>
 <p class="zii-subtitle">What you have, what it is worth, what is running low, and what is not moving —
 every tab uses the same filters below.<span class="zii-badge"><?php echo zii_e($tabs[$tab]); ?></span><?php
 if ($overview['low_skus'] > 0) echo '<span class="zii-badge zii-badge-low">' . zii_n($overview['low_skus']) . ' low</span>';

@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Inventory Insights — read-only inventory reporting.
  * Optional product columns (cost, vendor, shipping tag, stock location,
